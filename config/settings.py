@@ -23,6 +23,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'trips',
     'login',
+    'dashboard',
     'rest_framework',
     'rest_framework_simplejwt',
     'corsheaders',
