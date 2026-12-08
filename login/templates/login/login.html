@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    login
+{% endblock %}
+
+{% block content %}
+    <form class="gen-form" method="post">
+          {% csrf_token %}
+
+          <h2 class="gen-form__title">Login Form</h2>
+          <div class="form-group">
+            <label for="user_id">User ID <span class="form-required">*</span></label>
+            <input type="text" class="form-input" id="user_id" name="username" required>
+          </div>
+          <div class="form-group">
+            <label for="password">Password <span class="form-required">*</span></label>
+            <input type="password" class="form-input" id="password" name="password" placeholder="Enter your password" required oninvalid="this.setCustomValidity('Password must be at least 8 characters')" oninput="this.setCustomValidity('')">
+          </div>
+          <div class="form-group">
+            <button type="submit" class="form-submit">Submit</button>
+          </div>
+    </form>
+{% endblock %}
