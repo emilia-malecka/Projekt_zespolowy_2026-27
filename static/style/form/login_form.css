@@ -1,5 +1,4 @@
     *, *::before, *::after { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f1f5f9; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px; margin: 0; }
     .page-card { background: #fff; border-radius: 16px; padding: 40px; box-shadow: 0 4px 24px rgba(0,0,0,.08); width: 100%; max-width: 600px; }
     .gen-form{max-width:560px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2937}
     .gen-form__title{font-size:1.4rem;font-weight:800;margin:0 0 24px;color:#111827;letter-spacing:-.03em}

@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    dashboard
+{% endblock %}
+
+{% block content %}
+    {% include 'base_navbar.html' %}
+    {% if user.is_authenticated %}
+        <h1>Witaj, {{ user.username }}!</h1>
+    {% else %}
+        <h1>Nie jesteś zalogowany.</h1>
+    {% endif %}
+{% endblock %}
